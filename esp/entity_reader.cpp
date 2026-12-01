@@ -20,6 +20,21 @@ inline uint64_t rd(uint64_t p) { return p ? *reinterpret_cast<uint64_t*>(p) : 0;
 inline float rdf(uint64_t p) { return p ? *reinterpret_cast<float*>(p) : 0.f; }
 inline uint8_t rdb(uint64_t p) { return p ? *reinterpret_cast<uint8_t*>(p) : 0; }
 
+// ---------- quaternion ----------
+
+void qmul(const float a[4], const float b[4], float out[4]) {
+    out[0] = a[3] * b[0] + a[0] * b[3] + a[1] * b[2] - a[2] * b[1];
+    out[1] = a[3] * b[1] - a[0] * b[2] + a[1] * b[3] + a[2] * b[0];
+    out[2] = a[3] * b[2] + a[0] * b[1] - a[1] * b[0] + a[2] * b[3];
+    out[3] = a[3] * b[3] - a[0] * b[0] - a[1] * b[1] - a[2] * b[2];
+}
+
+void qnorm(float q[4]) {
+    const float l = std::sqrt(q[0] * q[0] + q[1] * q[1] + q[2] * q[2] + q[3] * q[3]);
+    if (l > 1e-6f) { q[0] /= l; q[1] /= l; q[2] /= l; q[3] /= l; }
+    else { q[0] = q[1] = q[2] = 0.f; q[3] = 1.f; }
+}
+
 void compose(const float p[3], const float q[4], float out[3]) {
     const float x = p[0] + out[0] * (1.f - 2.f * (q[1] * q[1] + q[2] * q[2]))
                          + out[1] * 2.f * (q[0] * q[1] - q[2] * q[3])
@@ -33,26 +48,44 @@ void compose(const float p[3], const float q[4], float out[3]) {
     out[0] = x; out[1] = y; out[2] = z;
 }
 
-bool world_pos(uint64_t trs, float out[3]) {
+// posicao e orientacao MUNDIAIS: local composto com toda a cadeia de pais
+bool world_trs(uint64_t trs, float pos[3], float rot[4]) {
     __try {
         if (!trs) return false;
-        std::memcpy(out, reinterpret_cast<void*>(trs + kTrsLocalPos), 12);
+        std::memcpy(pos, reinterpret_cast<void*>(trs + kTrsLocalPos), 12);
+        std::memcpy(rot, reinterpret_cast<void*>(trs + kTrsLocalRot), 16);
+
         for (int i = 0; i < 8; ++i) {
-            uint64_t father = rd(trs + kTrsFather);
+            const uint64_t father = rd(trs + kTrsFather);
             if (!father) break;
+
             float pp[3], pq[4];
             std::memcpy(pp, reinterpret_cast<void*>(father + kTrsLocalPos), 12);
             std::memcpy(pq, reinterpret_cast<void*>(father + kTrsLocalRot), 16);
-            compose(pp, pq, out);
+
+            compose(pp, pq, pos);
+            float nr[4];
+            qmul(pq, rot, nr);
+            std::memcpy(rot, nr, 16);
             trs = father;
         }
-        return std::isfinite(out[0]) && std::isfinite(out[1]) && std::isfinite(out[2]);
+        qnorm(rot);
+        return std::isfinite(pos[0]) && std::isfinite(pos[1]) && std::isfinite(pos[2]);
     }
     __except (EXCEPTION_EXECUTE_HANDLER) { return false; }
 }
 
+// ---------- utilidades ----------
+
 void utf8(const uint16_t* w, int32_t len, char* out, size_t cap) {
-    WideCharToMultiByte(CP_UTF8, 0, reinterpret_cast<const wchar_t*>(w), len, out, static_cast<int>(cap - 1), nullptr, nullptr);
+    WideCharToMultiByte(CP_UTF8, 0, reinterpret_cast<const wchar_t*>(w), len, out,
+                        static_cast<int>(cap - 1), nullptr, nullptr);
+}
+
+uint64_t fnv1a(const char* s) {
+    uint64_t h = 1469598103934665603ull;
+    for (; *s; ++s) { h ^= static_cast<uint8_t>(*s); h *= 1099511628211ull; }
+    return h;
 }
 
 size_t pick(uint64_t klass, const char* const* names, size_t n) {
@@ -103,6 +136,7 @@ bool init(Context& ctx) {
 
     ctx.klass_bindings = il2::class_from_name(img, "Axlebolt.Standoff.Gameplay.Player", "PlayerBindings");
     ctx.klass_object   = il2::class_from_name(img, "UnityEngine", "Object");
+    ctx.klass_netref   = il2::class_from_name(img, "Axlebolt.Standoff.NetCode", "NetObjectRef");
     if (!ctx.klass_bindings || !ctx.klass_object) return false;
 
     const uint64_t m = abi::call(il2::fn_class_method, ctx.klass_object,
@@ -119,17 +153,24 @@ bool init(Context& ctx) {
     static const char* hp[]   = { "Health", "health", "Hp", "hp", "CurrentHealth" };
     static const char* team[] = { "Team", "team", "TeamId", "teamId" };
     static const char* name[] = { "Nickname", "nickname", "Name", "name", "Nick" };
+    static const char* nref[] = { "NetObjectRef", "netObjectRef", "NetRef", "NetObject" };
 
     ctx.off_camera = pick(ctx.klass_bindings, cam, 3);
     ctx.off_local  = pick(ctx.klass_bindings, loc, 4);
     ctx.off_hp     = pick(ctx.klass_bindings, hp, 5);
     ctx.off_team   = pick(ctx.klass_bindings, team, 4);
     ctx.off_name   = pick(ctx.klass_bindings, name, 5);
+    ctx.off_netref = pick(ctx.klass_bindings, nref, 4);
     if (!ctx.off_camera) return false;
 
+    if (ctx.klass_netref) {
+        ctx.off_instid = il2::field_offset(ctx.klass_netref, "InstanceId");
+    }
+
     snprintf(ctx.resolved, sizeof(ctx.resolved),
-             "cam=%zu local=%zu hp=%zu team=%zu name=%zu",
-             ctx.off_camera, ctx.off_local, ctx.off_hp, ctx.off_team, ctx.off_name);
+             "cam=%zu local=%zu hp=%zu team=%zu name=%zu nref=%zu inst=%zu",
+             ctx.off_camera, ctx.off_local, ctx.off_hp, ctx.off_team,
+             ctx.off_name, ctx.off_netref, ctx.off_instid);
 
     ctx.ready = true;
     return true;
@@ -161,27 +202,7 @@ bool poll(Context& ctx, std::vector<Player>& out) {
         if (!trs) continue;
 
         Player p{};
-        if (!world_pos(trs, p.pos)) continue;
-        __try { std::memcpy(p.rot, reinterpret_cast<void*>(trs + kTrsLocalRot), 16); }
-        __except (EXCEPTION_EXECUTE_HANDLER) { p.rot[3] = 1.f; }
-
-        const uint64_t nref = ctx.off_netref ? rd(b + ctx.off_netref) : 0;
-        uint32_t base_id = 0;
-        if (nref) base_id = static_cast<uint32_t>(rd(nref + ctx.off_instid) & 0xFFFFFFFFu);
-        if (!base_id) base_id = static_cast<uint32_t>((b >> 4) & 0xFFFFFFFFu);
-
-        auto it = ctx.ids.find(b);
-        if (it == ctx.ids.end()) {
-            const uint32_t id = ctx.next_id++;
-            ctx.ids.emplace(b, id);
-            p.id = id;
-        } else {
-            p.id = it->second;
-        }
-
-        if (ctx.off_local && rdb(b + ctx.off_local)) { p.flags |= 1u << 1; ctx.local_id = p.id; }
-        if (ctx.off_hp) p.hp = rdf(b + ctx.off_hp); else p.flags |= 1u << 6;
-        if (ctx.off_team) p.team = rdb(b + ctx.off_team); else p.flags |= 1u << 7;
+        if (!world_trs(trs, p.pos, p.rot)) continue;
 
         if (ctx.off_name) {
             const uint64_t str = rd(b + ctx.off_name);
@@ -195,6 +216,28 @@ bool poll(Context& ctx, std::vector<Player>& out) {
         } else {
             p.flags |= 1u << 8;
         }
+
+        // chave de identidade: InstanceId > apelido > ponteiro.
+        // Apelido sobrevive a respawn; ponteiro nao. Colisao de apelido e possivel.
+        uint64_t key = 0;
+        if (ctx.off_netref && ctx.off_instid) {
+            const uint64_t nref = rd(b + ctx.off_netref);
+            if (nref) key = rd(nref + ctx.off_instid);
+        }
+        if (!key && p.name[0]) key = fnv1a(p.name) | (1ull << 63);
+        if (!key) key = b;
+
+        auto it = ctx.ids.find(key);
+        if (it == ctx.ids.end()) {
+            p.id = ctx.next_id++;
+            ctx.ids.emplace(key, p.id);
+        } else {
+            p.id = it->second;
+        }
+
+        if (ctx.off_local && rdb(b + ctx.off_local)) { p.flags |= 1u << 1; ctx.local_id = p.id; }
+        if (ctx.off_hp) p.hp = rdf(b + ctx.off_hp); else p.flags |= 1u << 6;
+        if (ctx.off_team) p.team = rdb(b + ctx.off_team); else p.flags |= 1u << 7;
 
         if (p.hp > 0.f) p.flags |= 1u;
         out.push_back(p);

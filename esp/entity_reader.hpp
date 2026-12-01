@@ -21,6 +21,7 @@ struct Player {
 struct Context {
     uint64_t klass_bindings = 0;
     uint64_t klass_object = 0;
+    uint64_t klass_netref = 0;
     uint64_t method_find = 0;
     uint64_t type_bindings = 0;
     uint64_t array_hold = 0;
@@ -33,7 +34,7 @@ struct Context {
     uint64_t cache_stamp = 0;
     uint32_t local_id = 0;
 
-    std::unordered_map<uint64_t, uint32_t> ids;
+    std::unordered_map<uint64_t, uint32_t> ids; // chave estavel -> id
     uint32_t next_id = 1;
 
     bool ready = false;

@@ -1,3 +1,1656 @@
 43122062 Frame: tracked=0 boxes=0 skeletons=0 size=1715x965
 43124078 Frame: tracked=0 boxes=0 skeletons=0 size=1715x965
 43126093 Frame: tracked=0 boxes=0 skeletons=0 size=1715x965
+446198718 DLL worker started; Android root is not used
+446198875 capture hook enabled; waiting for an emulator read
+446198875 Waiting for emulator VM
+446198875 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446199515 Connected to installed BstkVMM read APIs; sampling CPU address spaces
+446200578 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446200578 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446200578 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446200593 Scanning guest root 0xc6603000; paging=3; mapped ranges=208224
+446201234 Locating game memory
+446201234 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446202296 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446202296 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446203375 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446203375 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446203375 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446203375 Scanning guest root 0xc6603000; paging=3; mapped ranges=208217
+446203453 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446204515 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446204515 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446204515 Scanning guest root 0x112a19000; paging=3; mapped ranges=7733
+446205593 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446205593 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446205593 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446205593 Scanning guest root 0xc6603000; paging=3; mapped ranges=208224
+446205656 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446206718 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446206718 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446206718 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446207781 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446207781 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446207781 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446207796 Scanning guest root 0xc6603000; paging=3; mapped ranges=207977
+446207859 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446208921 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446208921 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446209984 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446209984 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446209984 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446210000 Scanning guest root 0xc6603000; paging=3; mapped ranges=207979
+446210062 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446211125 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446211125 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446211125 Scanning guest root 0x112a19000; paging=3; mapped ranges=7733
+446212187 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446212187 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446212187 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446212203 Scanning guest root 0xc6603000; paging=3; mapped ranges=207987
+446212265 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446213328 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446213328 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446213328 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446214390 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446214390 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446214390 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446214406 Scanning guest root 0xc6603000; paging=3; mapped ranges=207990
+446214468 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446215531 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446215531 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446216593 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446216593 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446216593 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446216609 Scanning guest root 0xc6603000; paging=3; mapped ranges=207999
+446216671 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446217734 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446217734 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446218796 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446218796 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446218796 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446218796 Scanning guest root 0xc6603000; paging=3; mapped ranges=208002
+446218875 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446219937 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446219937 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446221000 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446221000 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446221000 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446221015 Scanning guest root 0xc6603000; paging=3; mapped ranges=208013
+446221078 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446222140 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446222140 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446222140 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446223203 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446223203 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446223203 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446223203 Scanning guest root 0xc6603000; paging=3; mapped ranges=208015
+446223265 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446224343 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446224343 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446225406 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446225406 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446225406 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446225406 Scanning guest root 0xc6603000; paging=3; mapped ranges=208024
+446225468 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446226546 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446226546 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446227609 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446227609 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446227609 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446227609 Scanning guest root 0xc6603000; paging=3; mapped ranges=208002
+446227671 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446228750 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446228750 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446229812 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446229812 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446229812 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446229812 Scanning guest root 0xc6603000; paging=3; mapped ranges=208005
+446229875 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446230937 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446230937 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446232000 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446232000 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446232000 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446232015 Scanning guest root 0xc6603000; paging=3; mapped ranges=208020
+446232078 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446233140 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446233140 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446234203 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446234203 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446234203 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446234203 Scanning guest root 0xc6603000; paging=3; mapped ranges=208023
+446234281 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446235343 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446235343 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446235343 Scanning guest root 0x11abb4000; paging=3; mapped ranges=14659
+446235390 Scanning guest root 0x112a19000; paging=3; mapped ranges=7734
+446236453 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446236453 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446236453 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446236468 Scanning guest root 0xc6603000; paging=3; mapped ranges=208032
+446236531 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446237593 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446237593 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446238656 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446238656 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446238656 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446238656 Scanning guest root 0xc6603000; paging=3; mapped ranges=208034
+446238718 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446239781 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446239781 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446239781 Scanning guest root 0x10edf5000; paging=3; mapped ranges=26615
+446240890 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446240890 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446240890 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446240890 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446240890 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446241953 Scanning guest root 0xc6603000; paging=3; mapped ranges=208008
+446242031 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446243093 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446243093 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446243093 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446243093 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446243093 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446244156 Scanning guest root 0xc6603000; paging=3; mapped ranges=207789
+446244234 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446244234 Scanning guest root 0x113063000; paging=3; mapped ranges=27122
+446245312 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446245312 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446245312 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446245328 Scanning guest root 0xc6603000; paging=3; mapped ranges=207797
+446245390 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446246453 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446246453 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446247515 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446247515 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446247515 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446247531 Scanning guest root 0xc6603000; paging=3; mapped ranges=207800
+446247593 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446248656 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446248656 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446248656 Scanning guest root 0x112a19000; paging=3; mapped ranges=7734
+446249718 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446249718 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446249718 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446249734 Scanning guest root 0xc6603000; paging=3; mapped ranges=207802
+446249796 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446250859 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446250859 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446251921 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446251921 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446251921 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446251937 Scanning guest root 0xc6603000; paging=3; mapped ranges=207817
+446252000 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446253062 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446253062 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446254125 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446254125 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446254125 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446254125 Scanning guest root 0xc6603000; paging=3; mapped ranges=207821
+446254203 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446255265 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446255265 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446256328 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446256328 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446256328 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446256328 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446256328 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446257390 Scanning guest root 0xc6603000; paging=3; mapped ranges=207523
+446257468 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446257468 Scanning guest root 0xb2251000; paging=3; mapped ranges=12180
+446257484 Scanning guest root 0xcea6a000; paging=3; mapped ranges=26843
+446258562 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446258562 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446258562 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446258578 Scanning guest root 0xc6603000; paging=3; mapped ranges=207657
+446258640 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446259703 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446259703 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446260765 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446260765 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446260765 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446260781 Scanning guest root 0xc6603000; paging=3; mapped ranges=207634
+446260843 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446261906 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446261906 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446262968 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446262968 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446262968 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446262984 Scanning guest root 0xc6603000; paging=3; mapped ranges=207634
+446263046 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446264109 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446264109 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446264109 Scanning guest root 0x11abb4000; paging=3; mapped ranges=14658
+446265187 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446265187 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446265187 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446265187 Scanning guest root 0xc6603000; paging=3; mapped ranges=207643
+446265265 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446266328 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446266328 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446267390 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446267390 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446267390 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446267390 Scanning guest root 0xc6603000; paging=3; mapped ranges=207610
+446267453 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446268515 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446268515 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446269578 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446269578 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446269578 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446269593 Scanning guest root 0xc6603000; paging=3; mapped ranges=207525
+446269656 Frame: tracked=0 boxes=0 skeletons=0 size=1280x720
+446270718 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446270718 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446271796 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446271796 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446271796 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446271796 Scanning guest root 0xc6603000; paging=3; mapped ranges=207526
+446271875 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446272937 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446272937 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446272937 Scanning guest root 0x103af8000; paging=3; mapped ranges=486
+446274000 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446274000 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446274000 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446274000 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446274000 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446275062 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446275062 Scanning guest root 0xc6603000; paging=3; mapped ranges=207582
+446275140 Scanning guest root 0x10edf5000; paging=3; mapped ranges=25431
+446276203 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446276203 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446276203 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446276218 Scanning guest root 0xc6603000; paging=3; mapped ranges=207820
+446276281 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446277343 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446277343 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446278406 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446278406 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446278406 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446278406 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446278406 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446279484 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446279484 Scanning guest root 0xc6603000; paging=3; mapped ranges=207806
+446279546 Scanning guest root 0x9c493000; paging=3; mapped ranges=14473
+446279578 Scanning guest root 0x10d2f5000; paging=3; mapped ranges=8341
+446280671 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446280671 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446280671 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446280671 Scanning guest root 0x11b836000; paging=3; mapped ranges=1566
+446280671 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446281750 Scanning guest root 0xc6603000; paging=3; mapped ranges=208769
+446281812 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446281812 Scanning guest root 0x10edf5000; paging=3; mapped ranges=25061
+446282890 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446282890 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446282890 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446282906 Scanning guest root 0xc6603000; paging=3; mapped ranges=212329
+446282968 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446284031 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446284031 Scanning guest root 0x11b836000; paging=3; mapped ranges=1533
+446284031 Scanning guest root 0x103af8000; paging=3; mapped ranges=482
+446284031 Scanning guest root 0x10d2f5000; paging=3; mapped ranges=10245
+446285109 Scanning guest root 0xcea6a000; paging=3; mapped ranges=24856
+446285109 Scanning guest root 0x10edf5000; paging=3; mapped ranges=22734
+446285125 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446286171 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446286171 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446286171 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446286187 Scanning guest root 0xc6603000; paging=3; mapped ranges=212558
+446287328 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446287328 Scanning guest root 0x103af8000; paging=3; mapped ranges=482
+446287328 Scanning guest root 0x11b836000; paging=3; mapped ranges=1533
+446287328 Scanning guest root 0x10edf5000; paging=3; mapped ranges=22344
+446287343 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446288406 Scanning guest root 0x113063000; paging=3; mapped ranges=22039
+446288421 Scanning guest root 0xcea6a000; paging=3; mapped ranges=24074
+446289484 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446289484 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446289484 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446289500 Scanning guest root 0xc6603000; paging=3; mapped ranges=222548
+446289593 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446290656 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446290656 Scanning guest root 0x103af8000; paging=3; mapped ranges=482
+446290656 Scanning guest root 0x11b836000; paging=3; mapped ranges=1521
+446291718 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446291718 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446291718 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446291718 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446291718 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446292796 Scanning guest root 0xc6603000; paging=3; mapped ranges=226528
+446292875 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446292875 Scanning guest root 0x103af8000; paging=3; mapped ranges=482
+446292875 Scanning guest root 0x113063000; paging=3; mapped ranges=20132
+446293937 Scanning guest root 0xbd1a1000; paging=3; mapped ranges=0
+446293937 Scanning guest root 0xcacdf000; paging=3; mapped ranges=0
+446293937 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446293953 Scanning guest root 0xc6603000; paging=3; mapped ranges=230172
+446294031 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446295093 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446295093 Scanning guest root 0xcea6a000; paging=3; mapped ranges=22748
+446295109 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446295109 Scanning guest root 0x103af8000; paging=3; mapped ranges=482
+446296171 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446296171 Scanning guest root 0x96f98000; paging=3; mapped ranges=0
+446296171 Scanning guest root 0xcd224000; paging=3; mapped ranges=0
+446296171 Scanning guest root 0xb80b0000; paging=3; mapped ranges=0
+446296171 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446297234 Scanning guest root 0x10edf5000; paging=3; mapped ranges=20047
+446297250 Scanning guest root 0x11abb4000; paging=3; mapped ranges=13566
+446298312 Scanning guest root 0x96f98000; paging=3; mapped ranges=0
+446298312 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446298312 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446298328 Scanning guest root 0xc6603000; paging=3; mapped ranges=260222
+446298421 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446299484 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446299484 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446300546 Scanning guest root 0x96f98000; paging=3; mapped ranges=0
+446300546 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446300546 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446300562 Scanning guest root 0xc6603000; paging=3; mapped ranges=260509
+446300656 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446301718 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446301718 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446301718 Scanning guest root 0x8f725000; paging=3; mapped ranges=11250
+446302812 Scanning guest root 0x96f98000; paging=3; mapped ranges=0
+446302812 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446302812 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446302812 Scanning guest root 0xc6603000; paging=3; mapped ranges=261286
+446302906 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446303984 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446303984 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446305046 Scanning guest root 0x96f98000; paging=3; mapped ranges=0
+446305046 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446305046 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446305062 Scanning guest root 0xc6603000; paging=3; mapped ranges=261307
+446305156 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446306218 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446306218 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446306218 Scanning guest root 0x103af8000; paging=3; mapped ranges=482
+446307281 Scanning guest root 0x96f98000; paging=3; mapped ranges=0
+446307281 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446307281 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446307296 Scanning guest root 0xc6603000; paging=3; mapped ranges=261203
+446307375 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446308437 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446308437 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446309515 Scanning guest root 0x96f98000; paging=3; mapped ranges=0
+446309515 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446309515 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446309531 Scanning guest root 0xc6603000; paging=3; mapped ranges=261775
+446309609 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446310671 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446310671 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446310671 Scanning guest root 0x9c493000; paging=3; mapped ranges=13670
+446310703 Scanning guest root 0x11abb4000; paging=3; mapped ranges=14806
+446311765 Scanning guest root 0x11bd6d000; paging=3; mapped ranges=832
+446311765 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446312843 Scanning guest root 0x96f98000; paging=3; mapped ranges=0
+446312843 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446312843 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446312843 Scanning guest root 0xc6603000; paging=3; mapped ranges=262375
+446314015 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446314015 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446314015 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446315078 Scanning guest root 0x96f98000; paging=3; mapped ranges=0
+446315078 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446315078 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446315093 Scanning guest root 0xc6603000; paging=3; mapped ranges=261048
+446316234 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446316250 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446316250 Scanning guest root 0x11d432000; paging=3; mapped ranges=14562
+446316281 Scanning guest root 0x10edf5000; paging=3; mapped ranges=19906
+446316281 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446317343 Scanning guest root 0x96f98000; paging=3; mapped ranges=0
+446317343 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446317343 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446317359 Scanning guest root 0xc6603000; paging=3; mapped ranges=261321
+446318515 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446318515 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446318515 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446319578 Scanning guest root 0x96f98000; paging=3; mapped ranges=0
+446319578 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446319578 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446319593 Scanning guest root 0xc6603000; paging=3; mapped ranges=261177
+446320750 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446320750 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446320750 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446321812 Scanning guest root 0x96f98000; paging=3; mapped ranges=0
+446321812 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446321812 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446321828 Scanning guest root 0xc6603000; paging=3; mapped ranges=261517
+446322984 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446322984 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446322984 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446322984 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446324046 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446324046 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446324046 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446324062 Scanning guest root 0xc6603000; paging=3; mapped ranges=261091
+446325218 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446325218 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446325218 Scanning guest root 0x11abb4000; paging=3; mapped ranges=15305
+446325218 Scanning guest root 0x9c493000; paging=3; mapped ranges=13974
+446325234 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446326296 Scanning guest root 0x10edf5000; paging=3; mapped ranges=20110
+446327359 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446327359 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446327359 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446327375 Scanning guest root 0xc6603000; paging=3; mapped ranges=261042
+446327468 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446328531 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446328531 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446329593 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446329593 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446329593 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446329609 Scanning guest root 0xc6603000; paging=3; mapped ranges=261783
+446329703 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446330765 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446330765 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446330765 Scanning guest root 0x103af8000; paging=3; mapped ranges=482
+446330765 Scanning guest root 0x11d7d9000; paging=3; mapped ranges=322
+446331828 Scanning guest root 0x112a19000; paging=3; mapped ranges=6311
+446331828 Scanning guest root 0x11d432000; paging=3; mapped ranges=14649
+446331828 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446332890 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446332906 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446332906 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446332906 Scanning guest root 0xc6603000; paging=3; mapped ranges=262439
+446334062 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446334062 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446334062 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446335125 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446335125 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446335125 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446335140 Scanning guest root 0xc6603000; paging=3; mapped ranges=262224
+446336296 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446336296 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446336296 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446337359 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446337359 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446337359 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446337375 Scanning guest root 0xc6603000; paging=3; mapped ranges=262064
+446338734 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446338734 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446338734 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446339796 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446339796 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446339796 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446339796 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446340875 Scanning guest root 0xc6603000; paging=3; mapped ranges=262994
+446340968 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446340968 Scanning guest root 0x103af8000; paging=3; mapped ranges=482
+446340968 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446342031 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446342031 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446342031 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446342046 Scanning guest root 0xc6603000; paging=3; mapped ranges=263590
+446343203 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446343203 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446343203 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446344281 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446344281 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446344281 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446344296 Scanning guest root 0xc6603000; paging=3; mapped ranges=263318
+446345453 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446345453 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446345453 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446346515 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446346515 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446346515 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446346531 Scanning guest root 0xc6603000; paging=3; mapped ranges=263170
+446347703 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446347703 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446347703 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446348765 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446348765 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446348765 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446348781 Scanning guest root 0xc6603000; paging=3; mapped ranges=263023
+446349937 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446349937 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446349937 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446351000 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446351000 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446351000 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446351015 Scanning guest root 0xc6603000; paging=3; mapped ranges=263099
+446352171 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446352171 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446352171 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446353234 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446353234 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446353234 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446353250 Scanning guest root 0xc6603000; paging=3; mapped ranges=263272
+446354390 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446354390 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446354390 Scanning guest root 0x11abb4000; paging=3; mapped ranges=15302
+446354406 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446355468 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446355468 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446355468 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446355484 Scanning guest root 0xc6603000; paging=3; mapped ranges=263297
+446356625 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446356625 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446356625 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446357687 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446357703 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446357703 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446357703 Scanning guest root 0xc6603000; paging=3; mapped ranges=263454
+446358859 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446358859 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446358859 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446359921 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446359921 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446359921 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446359937 Scanning guest root 0xc6603000; paging=3; mapped ranges=263690
+446361093 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446361093 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446361093 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446362156 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446362171 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446362171 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446362171 Scanning guest root 0xc6603000; paging=3; mapped ranges=264507
+446363343 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446363343 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446363343 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446364406 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446364406 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446364406 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446364421 Scanning guest root 0xc6603000; paging=3; mapped ranges=264138
+446365578 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446365578 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446365578 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446366656 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446366656 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446366656 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446366671 Scanning guest root 0xc6603000; paging=3; mapped ranges=264146
+446367812 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446367812 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446367812 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446368875 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446368890 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446368890 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446368890 Scanning guest root 0xc6603000; paging=3; mapped ranges=264556
+446370062 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446370062 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446370062 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446371125 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446371125 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446371125 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446371140 Scanning guest root 0xc6603000; paging=3; mapped ranges=264598
+446372312 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446372312 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446372312 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446373359 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446373375 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446373375 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446373375 Scanning guest root 0xc6603000; paging=3; mapped ranges=264569
+446374531 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446374531 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446374531 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446375593 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446375593 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446375593 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446375609 Scanning guest root 0xc6603000; paging=3; mapped ranges=266201
+446376781 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446376781 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446376781 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446377843 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446377843 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446377843 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446377859 Scanning guest root 0xc6603000; paging=3; mapped ranges=266383
+446379015 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446379015 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446379015 Scanning guest root 0x103af8000; paging=3; mapped ranges=482
+446379015 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446380078 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446380078 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446380078 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446380093 Scanning guest root 0xc6603000; paging=3; mapped ranges=266403
+446381250 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446381250 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446381250 Scanning guest root 0x113063000; paging=3; mapped ranges=19569
+446381265 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446382312 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446382328 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446382328 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446382328 Scanning guest root 0xc6603000; paging=3; mapped ranges=266062
+446383484 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446383484 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446383484 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446384546 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446384546 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446384546 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446384562 Scanning guest root 0xc6603000; paging=3; mapped ranges=266306
+446385734 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446385734 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446385734 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446386796 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446386796 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446386796 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446386796 Scanning guest root 0xc6603000; paging=3; mapped ranges=266691
+446387968 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446387968 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446387968 Scanning guest root 0x112a19000; paging=3; mapped ranges=6273
+446387968 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446389031 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446389031 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446389031 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446389046 Scanning guest root 0xc6603000; paging=3; mapped ranges=266073
+446390203 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446390203 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446390203 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446390203 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446391265 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446391265 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446391265 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446391281 Scanning guest root 0xc6603000; paging=3; mapped ranges=266142
+446392421 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446392437 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446392437 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446393500 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446393500 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446393500 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446393500 Scanning guest root 0xc6603000; paging=3; mapped ranges=265520
+446394671 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446394671 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446394671 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446395734 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446395734 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446395734 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446395750 Scanning guest root 0xc6603000; paging=3; mapped ranges=266105
+446396906 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446396906 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446396906 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446397968 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446397968 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446397968 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446397968 Scanning guest root 0xc6603000; paging=3; mapped ranges=266421
+446399125 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446399125 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446399125 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446400203 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446400203 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446400203 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446400203 Scanning guest root 0xc6603000; paging=3; mapped ranges=266337
+446401359 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446401359 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446401359 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446402421 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446402421 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446402421 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446402437 Scanning guest root 0xc6603000; paging=3; mapped ranges=266144
+446403593 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446403609 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446403609 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446403609 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446404671 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446404671 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446404671 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446404671 Scanning guest root 0xc6603000; paging=3; mapped ranges=265815
+446405828 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446405843 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446405843 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446406906 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446406906 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446406906 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446406906 Scanning guest root 0xc6603000; paging=3; mapped ranges=265791
+446408078 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446408078 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446408078 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446409125 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446409140 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446409140 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446409140 Scanning guest root 0xc6603000; paging=3; mapped ranges=266820
+446410296 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446410296 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446410296 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446411359 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446411375 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446411375 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446411375 Scanning guest root 0xc6603000; paging=3; mapped ranges=266784
+446412546 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446412546 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446412546 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446413609 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446413609 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446413609 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446413609 Scanning guest root 0xc6603000; paging=3; mapped ranges=267152
+446414765 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446414765 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446414765 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446415828 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446415843 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446415843 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446415843 Scanning guest root 0xc6603000; paging=3; mapped ranges=266993
+446417000 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446417000 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446417000 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446418062 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446418062 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446418078 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446418078 Scanning guest root 0xc6603000; paging=3; mapped ranges=267160
+446419250 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446419250 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446419250 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446420312 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446420312 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446420312 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446420328 Scanning guest root 0xc6603000; paging=3; mapped ranges=267193
+446421484 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446421484 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446421484 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446422546 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446422546 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446422546 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446422562 Scanning guest root 0xc6603000; paging=3; mapped ranges=266613
+446423718 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446423718 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446423718 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446424781 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446424781 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446424781 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446424796 Scanning guest root 0xc6603000; paging=3; mapped ranges=266649
+446425968 Scanning guest root 0x11b836000; paging=3; mapped ranges=1518
+446425968 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446425968 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446427031 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446427031 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446427031 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446427031 Scanning guest root 0xc6603000; paging=3; mapped ranges=266469
+446428203 Scanning guest root 0x11b836000; paging=3; mapped ranges=1517
+446428203 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446428203 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446429265 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446429265 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446429265 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446429281 Scanning guest root 0xc6603000; paging=3; mapped ranges=268062
+446430437 Scanning guest root 0x11b836000; paging=3; mapped ranges=1517
+446430437 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446430437 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446431500 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446431500 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446431500 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446431515 Scanning guest root 0xc6603000; paging=3; mapped ranges=268865
+446432671 Scanning guest root 0x11b836000; paging=3; mapped ranges=1517
+446432671 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446432671 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446433734 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446433734 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446433734 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446433734 Scanning guest root 0xc6603000; paging=3; mapped ranges=268837
+446434906 Scanning guest root 0x11b836000; paging=3; mapped ranges=1517
+446434906 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446434906 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446435968 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446435968 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446435968 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446435968 Scanning guest root 0xc6603000; paging=3; mapped ranges=268289
+446437140 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446437140 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446437140 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446438203 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446438203 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446438203 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446438218 Scanning guest root 0xc6603000; paging=3; mapped ranges=271058
+446439390 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446439390 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446439390 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446440453 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446440453 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446440453 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446440468 Scanning guest root 0xc6603000; paging=3; mapped ranges=269996
+446441640 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446441640 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446441640 Scanning guest root 0x103af8000; paging=3; mapped ranges=482
+446441640 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446442703 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446442703 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446442703 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446442703 Scanning guest root 0xc6603000; paging=3; mapped ranges=270019
+446443875 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446443875 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446443875 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446444937 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446444937 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446444937 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446444937 Scanning guest root 0xc6603000; paging=3; mapped ranges=270640
+446446109 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446446109 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446446109 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446447171 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446447171 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446447171 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446447203 Scanning guest root 0xc6603000; paging=3; mapped ranges=269318
+446448406 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446448406 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446448406 Scanning guest root 0x10edf5000; paging=3; mapped ranges=25032
+446448421 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446449484 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446449484 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446449484 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446449500 Scanning guest root 0xc6603000; paging=3; mapped ranges=267726
+446450656 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446450671 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446450671 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446451734 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446451734 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446451734 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446451734 Scanning guest root 0xc6603000; paging=3; mapped ranges=268320
+446452906 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446452906 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446452906 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446452906 Scanning guest root 0x10edf5000; paging=3; mapped ranges=25076
+446452921 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446453984 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446453984 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446453984 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446454000 Scanning guest root 0xc6603000; paging=3; mapped ranges=268602
+446455171 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446455171 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446455171 Scanning guest root 0x113063000; paging=3; mapped ranges=21995
+446455171 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446456250 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446456250 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446456250 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446456250 Scanning guest root 0xc6603000; paging=3; mapped ranges=267968
+446457421 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446457421 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446457421 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446458484 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446458484 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446458484 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446458500 Scanning guest root 0xc6603000; paging=3; mapped ranges=267863
+446459656 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446459656 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446459656 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446460718 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446460718 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446460718 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446460734 Scanning guest root 0xc6603000; paging=3; mapped ranges=267638
+446461890 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446461890 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446461890 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446462953 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446462968 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446462968 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446462968 Scanning guest root 0xc6603000; paging=3; mapped ranges=267894
+446464140 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446464140 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446464140 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446465203 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446465203 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446465203 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446465218 Scanning guest root 0xc6603000; paging=3; mapped ranges=267644
+446466375 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446466375 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446466375 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446467437 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446467437 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446467437 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446467453 Scanning guest root 0xc6603000; paging=3; mapped ranges=268236
+446468609 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446468609 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446468609 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446468609 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446469671 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446469671 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446469671 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446469687 Scanning guest root 0xc6603000; paging=3; mapped ranges=267668
+446470859 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446470859 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446470859 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446471921 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446471921 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446471921 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446471937 Scanning guest root 0xc6603000; paging=3; mapped ranges=267146
+446473093 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446473093 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446473093 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446474156 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446474156 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446474156 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446474156 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446475234 Scanning guest root 0xc6603000; paging=3; mapped ranges=267891
+446475421 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446475421 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446476484 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446476484 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446476484 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446476500 Scanning guest root 0xc6603000; paging=3; mapped ranges=269203
+446477671 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446477671 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446477671 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446478734 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446478734 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446478734 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446478750 Scanning guest root 0xc6603000; paging=3; mapped ranges=269111
+446479906 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446479906 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446479906 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446479906 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446480968 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446480968 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446480968 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446480968 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446482046 Scanning guest root 0xc6603000; paging=3; mapped ranges=269170
+446482156 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446482156 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446483218 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446483218 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446483218 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446483218 Scanning guest root 0xc6603000; paging=3; mapped ranges=268998
+446484375 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446484375 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446484375 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446484375 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446485437 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446485437 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446485437 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446485453 Scanning guest root 0xc6603000; paging=3; mapped ranges=269158
+446486625 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446486625 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446486625 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446487687 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446487703 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446487703 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446487703 Scanning guest root 0xc6603000; paging=3; mapped ranges=269439
+446488859 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446488875 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446488875 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446488875 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446489921 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446489937 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446489937 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446489937 Scanning guest root 0xc6603000; paging=3; mapped ranges=269838
+446491109 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446491109 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446491109 Scanning guest root 0x11abb4000; paging=3; mapped ranges=14928
+446491125 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446492187 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446492187 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446492187 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446492203 Scanning guest root 0xc6603000; paging=3; mapped ranges=269733
+446493359 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446493359 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446493359 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446494421 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446494421 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446494421 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446494437 Scanning guest root 0xc6603000; paging=3; mapped ranges=269751
+446495593 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446495593 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446495593 Scanning guest root 0x11d432000; paging=3; mapped ranges=14994
+446495609 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446496671 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446496671 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446496671 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446496687 Scanning guest root 0xc6603000; paging=3; mapped ranges=269565
+446497859 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446497859 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446497859 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446498921 Scanning guest root 0x96f98000; paging=3; mapped ranges=1
+446498921 Scanning guest root 0xaca86000; paging=3; mapped ranges=0
+446498921 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446498937 Scanning guest root 0xc6603000; paging=3; mapped ranges=270016
+446500093 Scanning guest root 0xbd309000; paging=3; mapped ranges=0
+446500093 Scanning guest root 0x8f728000; paging=3; mapped ranges=0
+446500093 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446500093 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446500093 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446501156 Scanning guest root 0x11e41d000; paging=3; mapped ranges=14905
+446501171 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446501171 Scanning guest root 0x113063000; paging=3; mapped ranges=21698
+446502250 Scanning guest root 0x8f728000; paging=3; mapped ranges=0
+446502250 Scanning guest root 0xbd309000; paging=3; mapped ranges=0
+446502250 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446502250 Scanning guest root 0xc6603000; paging=3; mapped ranges=269781
+446502359 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446503406 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446503406 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446503406 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446504468 Scanning guest root 0x8f728000; paging=3; mapped ranges=0
+446504468 Scanning guest root 0xbd309000; paging=3; mapped ranges=0
+446504468 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446504484 Scanning guest root 0xc6603000; paging=3; mapped ranges=269568
+446504593 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446505656 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446505656 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446506703 Scanning guest root 0x8f728000; paging=3; mapped ranges=0
+446506703 Scanning guest root 0xbd309000; paging=3; mapped ranges=0
+446506703 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446506718 Scanning guest root 0xc6603000; paging=3; mapped ranges=269206
+446506812 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446507875 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446507875 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446507875 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446507875 Scanning guest root 0x9c493000; paging=3; mapped ranges=13783
+446508953 Scanning guest root 0x8f728000; paging=3; mapped ranges=0
+446508953 Scanning guest root 0xbd309000; paging=3; mapped ranges=0
+446508953 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446508953 Scanning guest root 0xc6603000; paging=3; mapped ranges=269210
+446509062 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446510125 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446510125 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446511187 Scanning guest root 0x8f728000; paging=3; mapped ranges=0
+446511187 Scanning guest root 0xbd309000; paging=3; mapped ranges=0
+446511187 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446511203 Scanning guest root 0xc6603000; paging=3; mapped ranges=268953
+446511296 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446512359 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446512359 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446513421 Scanning guest root 0xbd309000; paging=3; mapped ranges=0
+446513421 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446513421 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446513437 Scanning guest root 0xc6603000; paging=3; mapped ranges=268710
+446513531 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446514593 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446514593 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446514593 Scanning guest root 0x8f728000; paging=3; mapped ranges=0
+446514593 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446515656 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446515656 Scanning guest root 0xbd309000; paging=3; mapped ranges=0
+446515656 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446515671 Scanning guest root 0xc6603000; paging=3; mapped ranges=269189
+446515765 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446516828 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446516828 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446517890 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446517890 Scanning guest root 0xbd309000; paging=3; mapped ranges=0
+446517890 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446517890 Scanning guest root 0xc6603000; paging=3; mapped ranges=269399
+446517984 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446519046 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446519046 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446520125 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446520125 Scanning guest root 0xbd309000; paging=3; mapped ranges=0
+446520125 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446520125 Scanning guest root 0xc6603000; paging=3; mapped ranges=269610
+446520218 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446521281 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446521281 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446522343 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446522343 Scanning guest root 0xbd309000; paging=3; mapped ranges=0
+446522343 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446522359 Scanning guest root 0xc6603000; paging=3; mapped ranges=269721
+446522484 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446523546 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446523546 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446524609 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446524609 Scanning guest root 0xbd309000; paging=3; mapped ranges=0
+446524609 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446524625 Scanning guest root 0xc6603000; paging=3; mapped ranges=269267
+446524703 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446525765 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446525765 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446525765 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446525765 Scanning guest root 0x11e41d000; paging=3; mapped ranges=15874
+446526843 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446526843 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446526843 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446526843 Scanning guest root 0xc6603000; paging=3; mapped ranges=268634
+446526937 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446528000 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446528000 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446529062 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446529062 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446529062 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446529062 Scanning guest root 0xc6603000; paging=3; mapped ranges=268961
+446529171 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446530234 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446530234 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446530234 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446531296 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446531296 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446531296 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446531296 Scanning guest root 0xc6603000; paging=3; mapped ranges=268521
+446531390 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446532453 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446532468 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446533515 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446533515 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446533515 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446533531 Scanning guest root 0xc6603000; paging=3; mapped ranges=268579
+446533625 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446534687 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446534687 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446535750 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446535750 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446535750 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446535750 Scanning guest root 0xc6603000; paging=3; mapped ranges=268360
+446535843 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446536906 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446536906 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446536906 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446537984 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446537984 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446537984 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446537984 Scanning guest root 0xc6603000; paging=3; mapped ranges=267711
+446538093 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446539156 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446539156 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446540218 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446540218 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446540218 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446540218 Scanning guest root 0xc6603000; paging=3; mapped ranges=268586
+446540312 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446541375 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446541390 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446542453 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446542453 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446542453 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446542453 Scanning guest root 0xc6603000; paging=3; mapped ranges=268394
+446542546 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446543609 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446543609 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446544687 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446544687 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446544687 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446544687 Scanning guest root 0xc6603000; paging=3; mapped ranges=268244
+446544781 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446545843 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446545843 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446546906 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446546906 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446546906 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446546921 Scanning guest root 0xc6603000; paging=3; mapped ranges=267776
+446547000 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446548062 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446548062 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446549125 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446549125 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446549125 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446549140 Scanning guest root 0xc6603000; paging=3; mapped ranges=268448
+446549234 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446550296 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446550296 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446551359 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446551359 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446551359 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446551359 Scanning guest root 0xc6603000; paging=3; mapped ranges=268280
+446551468 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446552515 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446552515 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446553593 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446553593 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446553593 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446553593 Scanning guest root 0xc6603000; paging=3; mapped ranges=269078
+446553687 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446554750 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446554750 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446555812 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446555812 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446555812 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446555828 Scanning guest root 0xc6603000; paging=3; mapped ranges=268860
+446555921 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446556984 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446556984 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446556984 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446556984 Scanning guest root 0xb2251000; paging=3; mapped ranges=10338
+446558046 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446558046 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446558046 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446558062 Scanning guest root 0xc6603000; paging=3; mapped ranges=268541
+446558156 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446559218 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446559218 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446560296 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446560296 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446560296 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446560296 Scanning guest root 0xc6603000; paging=3; mapped ranges=268987
+446560390 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446561453 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446561453 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446562515 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446562515 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446562515 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446562515 Scanning guest root 0xc6603000; paging=3; mapped ranges=269151
+446562609 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446563687 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446563687 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446564750 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446564750 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446564750 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446564750 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446564750 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446565828 Scanning guest root 0xc6603000; paging=3; mapped ranges=268053
+446565921 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446566984 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446566984 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446566984 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446566984 Scanning guest root 0xc6603000; paging=3; mapped ranges=267505
+446567078 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446568140 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446568140 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446568140 Scanning guest root 0x9c493000; paging=3; mapped ranges=13781
+446569218 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446569218 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446569218 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446569218 Scanning guest root 0xc6603000; paging=3; mapped ranges=267916
+446569312 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446570375 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446570375 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446571437 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446571437 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446571437 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446571453 Scanning guest root 0xc6603000; paging=3; mapped ranges=268051
+446571546 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446572625 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446572625 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446573687 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446573687 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446573687 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446573687 Scanning guest root 0xc6603000; paging=3; mapped ranges=268240
+446573781 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446574843 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446574843 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446574843 Scanning guest root 0x103af8000; paging=3; mapped ranges=481
+446575906 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446575906 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446575906 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446575921 Scanning guest root 0xc6603000; paging=3; mapped ranges=268699
+446576015 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446577062 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446577062 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446578125 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446578125 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446578125 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446578140 Scanning guest root 0xc6603000; paging=3; mapped ranges=268797
+446578234 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446579296 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446579296 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446580359 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446580359 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446580359 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446580375 Scanning guest root 0xc6603000; paging=3; mapped ranges=268561
+446580468 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446581531 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446581531 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446582593 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446582593 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446582593 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446582609 Scanning guest root 0xc6603000; paging=3; mapped ranges=267733
+446582703 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446583765 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446583765 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446583765 Scanning guest root 0x103af8000; paging=3; mapped ranges=486
+446583765 Scanning guest root 0x11bd6d000; paging=3; mapped ranges=864
+446584828 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446584828 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446584828 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446584828 Scanning guest root 0xc6603000; paging=3; mapped ranges=269772
+446584937 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446586000 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446586000 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446586000 Scanning guest root 0x220e000; paging=3; mapped ranges=0
+446587062 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446587062 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446587062 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446587062 Scanning guest root 0xc6603000; paging=3; mapped ranges=269762
+446587156 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446588218 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446588218 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446589281 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446589281 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446589281 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446589296 Scanning guest root 0xc6603000; paging=3; mapped ranges=269742
+446589375 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446590437 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446590437 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446591515 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446591515 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446591515 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446591515 Scanning guest root 0xc6603000; paging=3; mapped ranges=269979
+446591609 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446592671 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446592671 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446593734 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446593734 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446593734 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446593750 Scanning guest root 0xc6603000; paging=3; mapped ranges=270020
+446593843 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446594906 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446594906 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446595968 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446595968 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446595968 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446595984 Scanning guest root 0xc6603000; paging=3; mapped ranges=270096
+446596062 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446597125 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446597125 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446598187 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446598187 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446598187 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446598203 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446598203 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446599265 Scanning guest root 0xc6603000; paging=3; mapped ranges=269990
+446599359 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446599359 Scanning guest root 0x103af8000; paging=3; mapped ranges=486
+446600421 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446600421 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446600421 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446600421 Scanning guest root 0xc6603000; paging=3; mapped ranges=268090
+446600531 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446601593 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446601593 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446601593 Scanning guest root 0x113063000; paging=3; mapped ranges=22779
+446601593 Scanning guest root 0x10edf5000; paging=3; mapped ranges=24050
+446602671 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446602671 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446602671 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446602671 Scanning guest root 0xc6603000; paging=3; mapped ranges=268254
+446602765 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446603828 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446603828 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446604890 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446604890 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446604890 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446604906 Scanning guest root 0xc6603000; paging=3; mapped ranges=268198
+446605000 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446606078 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446606078 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446607125 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446607125 Scanning guest root 0xc6560000; paging=3; mapped ranges=0
+446607125 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446607140 Scanning guest root 0xc6603000; paging=3; mapped ranges=268186
+446607234 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446608296 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446608296 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446609359 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446609359 Scanning guest root 0xc6560000; paging=3; mapped ranges=6
+446609812 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446609812 Scanning guest root 0xc6603000; paging=3; mapped ranges=268305
+446609921 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446610984 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446610984 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446612062 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446612062 Scanning guest root 0xc6560000; paging=3; mapped ranges=6
+446612156 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446612171 Scanning guest root 0xc6603000; paging=3; mapped ranges=268350
+446612250 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446613312 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446613312 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446614375 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446614375 Scanning guest root 0xc6560000; paging=3; mapped ranges=6
+446614468 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446614484 Scanning guest root 0xc6603000; paging=3; mapped ranges=268338
+446614578 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446615640 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446615640 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446616703 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446616703 Scanning guest root 0xc6560000; paging=3; mapped ranges=6
+446616796 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446616796 Scanning guest root 0xc6603000; paging=3; mapped ranges=268319
+446616890 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446617953 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446617953 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446619015 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446619015 Scanning guest root 0xc6560000; paging=3; mapped ranges=6
+446619109 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446619125 Scanning guest root 0xc6603000; paging=3; mapped ranges=268324
+446619218 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446620281 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446620281 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446621343 Scanning guest root 0xb807b000; paging=3; mapped ranges=4
+446621343 Scanning guest root 0xc6560000; paging=3; mapped ranges=6
+446621453 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446621468 Scanning guest root 0xc6603000; paging=3; mapped ranges=268498
+446621546 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446622609 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446622625 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446622625 Scanning guest root 0x103af8000; paging=3; mapped ranges=486
+446623671 Scanning guest root 0xb807b000; paging=3; mapped ranges=2
+446623687 Scanning guest root 0xc6560000; paging=3; mapped ranges=6
+446623765 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446623781 Scanning guest root 0xc6603000; paging=3; mapped ranges=233659
+446623859 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446624906 Scanning guest root 0x103af8000; paging=3; mapped ranges=486
+446624906 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446624906 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446624921 Scanning guest root 0x10edf5000; paging=3; mapped ranges=22703
+446625984 Scanning guest root 0x113063000; paging=3; mapped ranges=21150
+446625984 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446627046 Scanning guest root 0xb807b000; paging=3; mapped ranges=2
+446627046 Scanning guest root 0xc6560000; paging=3; mapped ranges=6
+446627203 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446627203 Scanning guest root 0xc6603000; paging=3; mapped ranges=247891
+446628390 Scanning guest root 0x103af8000; paging=3; mapped ranges=486
+446628390 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446628390 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446628390 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446629453 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446629453 Scanning guest root 0xc6560000; paging=3; mapped ranges=6
+446629562 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446629562 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446630640 Scanning guest root 0xc6603000; paging=3; mapped ranges=268456
+446630734 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446630734 Scanning guest root 0x103af8000; paging=3; mapped ranges=486
+446630734 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446631796 Scanning guest root 0xc6560000; paging=3; mapped ranges=6
+446632187 Scanning guest root 0xc6603000; paging=3; mapped ranges=276975
+446632296 Scanning guest root 0xcd204000; paging=3; mapped ranges=0
+446632296 Scanning guest root 0xb807b000; paging=3; mapped ranges=0
+446633359 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446633359 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446633359 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446633359 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446633359 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446634421 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446634421 Scanning guest root 0x11d432000; paging=3; mapped ranges=12574
+446634421 Scanning guest root 0xcad4a000; paging=3; mapped ranges=0
+446634437 Scanning guest root 0xcea6a000; paging=3; mapped ranges=22254
+446635500 Scanning guest root 0x10edf5000; paging=3; mapped ranges=20676
+446635515 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446636578 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446636578 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446636578 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446636578 Scanning guest root 0xc6603000; paging=3; mapped ranges=290302
+446637734 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446637734 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446637734 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446638796 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446638796 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446638796 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446638796 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446639875 Scanning guest root 0xc6603000; paging=3; mapped ranges=290979
+446639968 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446639968 Scanning guest root 0x11abb4000; paging=3; mapped ranges=14500
+446639984 Scanning guest root 0x10d2f5000; paging=3; mapped ranges=7627
+446639984 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446641046 Scanning guest root 0x9c493000; paging=3; mapped ranges=13801
+446641046 Scanning guest root 0x11b961000; paging=3; mapped ranges=715
+446642125 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446642125 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446642125 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446642125 Scanning guest root 0xc6603000; paging=3; mapped ranges=291016
+446642234 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446643296 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446643296 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446644359 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446644359 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446644359 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446644375 Scanning guest root 0xc6603000; paging=3; mapped ranges=291570
+446644468 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446645531 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446645531 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446645531 Scanning guest root 0x10edf5000; paging=3; mapped ranges=20605
+446645546 Scanning guest root 0x111877000; paging=3; mapped ranges=5917
+446646625 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446646625 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446646625 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446646640 Scanning guest root 0xc6603000; paging=3; mapped ranges=291653
+446646734 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446647796 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446647796 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446648875 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446648875 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446648875 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446648875 Scanning guest root 0xc6603000; paging=3; mapped ranges=291725
+446648984 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446650046 Scanning guest root 0x11b836000; paging=3; mapped ranges=1516
+446650046 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446651109 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446651109 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446651109 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446651125 Scanning guest root 0xc6603000; paging=3; mapped ranges=291657
+446651234 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446652296 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446652296 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446652296 Scanning guest root 0x10edf5000; paging=3; mapped ranges=20699
+446653375 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446653375 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446653375 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446653390 Scanning guest root 0xc6603000; paging=3; mapped ranges=291682
+446653484 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446654546 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446654546 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446655625 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446655625 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446655625 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446655625 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446655625 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446656687 Scanning guest root 0xc6603000; paging=3; mapped ranges=291922
+446656796 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446656796 Scanning guest root 0xcd106000; paging=3; mapped ranges=24316
+446657921 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446657921 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446657921 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446657937 Scanning guest root 0xc6603000; paging=3; mapped ranges=291701
+446658046 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446659109 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446659109 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446660171 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446660171 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446660171 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446660187 Scanning guest root 0xc6603000; paging=3; mapped ranges=291559
+446660281 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446661343 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446661343 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446662406 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446662406 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446662406 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446662421 Scanning guest root 0xc6603000; paging=3; mapped ranges=291647
+446662515 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446663593 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446663593 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446664656 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446664656 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446664656 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446664671 Scanning guest root 0xc6603000; paging=3; mapped ranges=292338
+446664765 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446665828 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446665828 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446666890 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446666890 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446666890 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446666906 Scanning guest root 0xc6603000; paging=3; mapped ranges=292543
+446667078 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446668140 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446668140 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446669203 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446669203 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446669203 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446669218 Scanning guest root 0xc6603000; paging=3; mapped ranges=292490
+446669312 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446670375 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446670375 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446671453 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446671453 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446671453 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446671453 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446671453 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446672531 Scanning guest root 0xc6603000; paging=3; mapped ranges=293039
+446672625 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446673687 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446673687 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446673687 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446673703 Scanning guest root 0xc6603000; paging=3; mapped ranges=293068
+446673796 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446674875 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446674875 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446674875 Scanning guest root 0x11d432000; paging=3; mapped ranges=13318
+446675937 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446675937 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446675937 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446675953 Scanning guest root 0xc6603000; paging=3; mapped ranges=293031
+446676046 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446677109 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446677109 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446678171 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446678171 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446678171 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446678187 Scanning guest root 0xc6603000; paging=3; mapped ranges=293384
+446678281 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446679343 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446679343 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446680406 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446680406 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446680406 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446680421 Scanning guest root 0xc6603000; paging=3; mapped ranges=293466
+446680515 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446681578 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446681578 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446682656 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446682656 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446682656 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446682656 Scanning guest root 0xc6603000; paging=3; mapped ranges=293082
+446682765 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446683828 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446683828 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446684890 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446684890 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446684890 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446684906 Scanning guest root 0xc6603000; paging=3; mapped ranges=293324
+446685000 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446686062 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446686062 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446687125 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446687125 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446687125 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446687140 Scanning guest root 0xc6603000; paging=3; mapped ranges=293880
+446687234 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446688296 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446688296 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446689359 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446689359 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446689359 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446689375 Scanning guest root 0xc6603000; paging=3; mapped ranges=293897
+446689468 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446690531 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446690531 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446691593 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446691593 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446691593 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446691609 Scanning guest root 0xc6603000; paging=3; mapped ranges=293757
+446691703 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446692765 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446692765 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446692765 Scanning guest root 0x11d432000; paging=3; mapped ranges=13285
+446693828 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446693828 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446693828 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446693843 Scanning guest root 0xc6603000; paging=3; mapped ranges=293789
+446693953 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446695015 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446695015 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446696078 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446696078 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446696078 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446696078 Scanning guest root 0xc6603000; paging=3; mapped ranges=294016
+446696187 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446697250 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446697250 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446698312 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446698312 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446698312 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446698312 Scanning guest root 0x11d7e9000; paging=3; mapped ranges=335
+446698312 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900
+446699390 Scanning guest root 0xc6603000; paging=3; mapped ranges=294098
+446699500 Scanning guest root 0x11b836000; paging=3; mapped ranges=1532
+446700562 Scanning guest root 0xaf2f3000; paging=3; mapped ranges=0
+446700562 Scanning guest root 0xb2186000; paging=3; mapped ranges=0
+446700562 Scanning guest root 0xbffb6000; paging=3; mapped ranges=0
+446700578 Scanning guest root 0xc6603000; paging=3; mapped ranges=294175
+446700671 Frame: tracked=0 boxes=0 skeletons=0 size=1600x900

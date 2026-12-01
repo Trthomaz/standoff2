@@ -25,6 +25,7 @@ uint32_t g_tick = 0;
 uint64_t g_last_ms = 0;
 bool g_busy = false;
 bool g_ready = false;
+uint64_t g_assemblies = 0;
 
 constexpr uint64_t kPeriodMs = 31; // ~32 Hz
 
@@ -39,10 +40,10 @@ float detour() {
     if (now - g_last_ms >= kPeriodMs) {
         g_last_ms = now;
         if (!g_ready) g_ready = dyn::init(g_ctx);
-        if (g_ready && dyn::poll(g_ctx, g_buf)) {
-            if (demo::active()) demo::frame(g_tick, g_buf, g_ctx.local_id);
-            ++g_tick;
-        }
+
+        dyn::poll(g_ctx, g_buf);                 // limpa g_buf mesmo sem estar pronto
+        if (demo::active()) demo::frame(g_tick, g_buf, g_ctx.local_id);
+        ++g_tick;
     }
     g_busy = false;
     return r;
@@ -61,6 +62,7 @@ void* find_target() {
     const uint64_t* asms = reinterpret_cast<const uint64_t*>(
         abi::call(il2::fn_domain_assemblies, il2::domain, reinterpret_cast<uint64_t>(&n)));
     if (!asms) return nullptr;
+    g_assemblies = n;
 
     for (size_t i = 0; i < n; ++i) {
         const uint64_t img = abi::call(il2::fn_assembly_image, asms[i]);
@@ -107,5 +109,7 @@ void remove() {
 
 bool installed() { return g_on.load(); }
 uint64_t calls() { return g_calls.load(); }
+uint64_t assemblies() { return g_assemblies; }
+uint64_t module_base() { return il2::module_base; }
 
 } // namespace hook

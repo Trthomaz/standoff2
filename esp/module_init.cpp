@@ -10,6 +10,7 @@ namespace {
 HMODULE g_self = nullptr;
 HANDLE g_thread = nullptr;
 volatile LONG g_stop = 0;
+volatile LONG g_done = 0;
 FILE* g_log = nullptr;
 
 void logf(const char* fmt, ...) {
@@ -39,7 +40,8 @@ DWORD WINAPI worker(LPVOID) {
     while (!InterlockedCompareExchange(&g_stop, 0, 0)) {
         if (!hook::installed()) {
             if (hook::install()) {
-                logf("hook: instalado");
+                logf("hook: instalado elf=0x%llx asm=%llu", hook::module_base(), hook::assemblies());
+                if (hook::assemblies() == 0) logf("hook: AVISO zero assemblies, ambiente suspeito");
                 backoff = 250;
             } else {
                 Sleep(backoff);
@@ -66,6 +68,7 @@ DWORD WINAPI worker(LPVOID) {
     hook::remove();
     demo::shutdown();
     logf("worker: stop");
+    InterlockedExchange(&g_done, 1);
     return 0;
 }
 
@@ -80,7 +83,8 @@ BOOL APIENTRY DllMain(HMODULE mod, DWORD reason, LPVOID) {
     } else if (reason == DLL_PROCESS_DETACH) {
         InterlockedExchange(&g_stop, 1);
         if (g_thread) {
-            WaitForSingleObject(g_thread, 1500);
+            const DWORD r = WaitForSingleObject(g_thread, 2000);
+            if (r != WAIT_OBJECT_0) logf("detach: worker nao saiu em 2s, seguindo");
             CloseHandle(g_thread);
             g_thread = nullptr;
         }

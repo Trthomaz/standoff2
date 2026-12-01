@@ -17,8 +17,13 @@ cl /nologo /LD /O2 /std:c++17 /EHsc /MT /DNDEBUG /DWIN32_LEAN_AND_MEAN /DNOMINMA
    frame_hook.cpp ^
    entity_reader.cpp ^
    recorder.cpp ^
-   third_party\minhook\src\*.c ^
+   third_party\minhook\src\buffer.c ^
+   third_party\minhook\src\hook.c ^
+   third_party\minhook\src\trampoline.c ^
+   third_party\minhook\src\hde\hde64.c ^
    /I third_party\minhook\include ^
+   /I third_party\minhook\src ^
+   /I third_party\minhook\src\hde ^
    /Fe:bin\hdplayer-esp-current.dll ^
    /link /SUBSYSTEM:WINDOWS
 

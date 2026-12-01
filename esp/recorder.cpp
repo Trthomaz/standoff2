@@ -11,6 +11,14 @@
 namespace demo {
 namespace {
 
+// ---- nomes de chave do contrato v1: ajuste so aqui ----
+constexpr const char* kKeyTick   = "tick";
+constexpr const char* kKeyTs     = "ts_ms";
+constexpr const char* kKeyLocal  = "local";
+constexpr const char* kKeyPos    = "pos";
+constexpr const char* kKeyRot    = "rot";
+// ------------------------------------------------------
+
 std::mutex g_mx;
 Config g_cfg;
 std::ofstream g_out;
@@ -64,7 +72,7 @@ bool open_file() {
     meta += "{\"t\":\"meta\",\"schema\":1,\"producer\":\"esp/dyn\",\"game\":\"com.axlebolt.standoff2\",";
     meta += "\"observed\":[\"x\",\"y\",\"z\",\"rot\",\"hp\",\"team\",\"name\",\"local\"],";
     meta += "\"absent\":[\"ammo\",\"shots\",\"damage\",\"grenades\",\"round\",\"map\",\"score\",\"server_tick\"],";
-    meta += "\"units\":\"meters_unverified\"}";
+    meta += "\"id_rule\":\"instance_id>name>ptr\",\"units\":\"meters_unverified\"}";
     g_out.write(meta.data(), static_cast<std::streamsize>(meta.size()));
     g_out.put('\n');
     g_out.flush();
@@ -117,10 +125,11 @@ bool frame(uint32_t tick, const std::vector<Player>& players, uint32_t local_id)
 
     std::string o;
     o.reserve(4096);
-    o += "{\"t\":\"frame\",\"tick\":"; o += std::to_string(tick);
-    o += ",\"ts_ms\":";                o += std::to_string(ts);
-    o += ",\"local\":";                o += std::to_string(local_id);
-    o += ",\"n\":";                    o += std::to_string(players.size());
+    o += "{\"t\":\"frame\",\"";
+    o += kKeyTick; o += "\":"; o += std::to_string(tick);
+    o += ",\""; o += kKeyTs; o += "\":"; o += std::to_string(ts);
+    o += ",\""; o += kKeyLocal; o += "\":"; o += std::to_string(local_id);
+    o += ",\"n\":"; o += std::to_string(players.size());
     o += ",\"players\":[";
     for (size_t i = 0; i < players.size(); ++i) {
         const Player& p = players[i];
@@ -129,9 +138,11 @@ bool frame(uint32_t tick, const std::vector<Player>& players, uint32_t local_id)
         o += ",\"flags\":"; o += std::to_string(p.flags);
         o += ",\"team\":"; o += std::to_string(static_cast<int>(p.team));
         o += ",\"hp\":"; o += std::to_string(p.hp);
-        char b[160];
-        snprintf(b, sizeof(b), ",\"pos\":[%.4f,%.4f,%.4f],\"rot\":[%.4f,%.4f,%.4f,%.4f]",
-                 p.pos[0], p.pos[1], p.pos[2], p.rot[0], p.rot[1], p.rot[2], p.rot[3]);
+        char b[200];
+        snprintf(b, sizeof(b),
+                 ",\"%s\":[%.4f,%.4f,%.4f],\"%s\":[%.4f,%.4f,%.4f,%.4f]",
+                 kKeyPos, p.pos[0], p.pos[1], p.pos[2],
+                 kKeyRot, p.rot[0], p.rot[1], p.rot[2], p.rot[3]);
         o += b;
         o += ",\"name\":"; put_str(o, p.name, kNameMax);
         o += '}';
